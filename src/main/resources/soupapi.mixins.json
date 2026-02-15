@@ -1,0 +1,54 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "padej.soup.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ClientConnectionMixin",
+    "EntityMixin",
+    "LivingEntityMixin",
+    "ScoreboardMixin",
+    "TextVisitFactoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "priority": 1500,
+  "overwrites": {
+    "conformVisibility": true
+  },
+  "client": [
+    "BackGroundRendererMixin",
+    "BossBarHudMixin",
+    "ChatScreenMixin",
+    "ClientConnectionKickMixin",
+    "ClientPlayerEntityMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ClientWorldMixin",
+    "ClientWorldPropertiesMixin",
+    "DrawContextMixin",
+    "EndCrystalEntityRendererMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityRendererMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "KeyBindingMixin",
+    "KeyboardMixin",
+    "LightmapCoordinatesRetrieverMixin",
+    "LightmapTextureManagerMixin",
+    "MinecraftClientMixin",
+    "MouseMixin",
+    "MultiplayerScreenMixin",
+    "NativeImageMixin",
+    "PlayerEntityRendererMixin",
+    "PlayerListHudMixin",
+    "ScreenMixin",
+    "SurvivalInventoryMixin",
+    "WorldRendererMixin",
+    "accessor.EndCrystalEntityModelAccessor",
+    "accessor.PlayerListEntryAccessor"
+  ]
+}

@@ -1,0 +1,33 @@
+
+{
+  "accessWidener": "soupapi.accesswidener",
+  "schemaVersion": 1,
+  "id": "soupapi",
+  "version": "${version}",
+  "name": "soupapi",
+  "description": "Minecraft Modification",
+  "icon": "assets/soupapi/soup.png",
+  "authors": [
+    "Padej_"
+  ],
+  "contact": {
+    "website": "none",
+    "repo": "none"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "padej.soup.core.Main"
+    ]
+  },
+  "mixins": [
+    "soupapi.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-resource-loader-v0": "*",
+    "fabric": "*",
+    "minecraft": "~${minecraft_version}"
+  }
+}
